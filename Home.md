@@ -4,7 +4,7 @@ Confirmed working:
 ------------------------------
 AudioRealism ABL 2.06
 
-Bram@Smartelectronix.com S(m)exoscope
+Bram@Smartelectronx S(m)exoscope
 
 Magnus@Smartelectronx Ambience VST
 
