@@ -10,6 +10,8 @@ Magnus@Smartelectronx Ambience VST
 
 ReFX quadraSID
 
+Sugar-Bytes Effectrix
+
 Tunefish 4
 
 Voxengo SPAN, MSED, Lateny Delay, ...
