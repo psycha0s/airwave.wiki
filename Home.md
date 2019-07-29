@@ -20,6 +20,5 @@ Voxengo SPAN, MSED, Lateny Delay, ...
 Not working:
 ------------------------------
 LinPlug Albino 3.22 (both 32-bit and 64-bit, only registration screen working, plugin itself doesnt work)
-Synapse 
 
-Audio DUNE 1.4
+Synapse Audio DUNE 1.4
