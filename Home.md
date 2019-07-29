@@ -12,6 +12,8 @@ ReFX quadraSID
 
 Tunefish 4
 
+Voxengo SPAN, MSED, Lateny Delay, ...
+
 
 Not working:
 ------------------------------
