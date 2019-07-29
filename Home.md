@@ -5,3 +5,8 @@ Confirmed working:
 ReFX quadraSID
 
 Tunefish 4
+
+
+Not working:
+------------------------------
+LinPlug Albino 3.22 (both 32-bit and 64-bit)
