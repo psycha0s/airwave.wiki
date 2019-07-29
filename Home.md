@@ -2,6 +2,8 @@ Welcome to the airwave wiki!
 
 Confirmed working:
 ------------------------------
+AudioRealism ABL 2.06
+
 ReFX quadraSID
 
 Tunefish 4
