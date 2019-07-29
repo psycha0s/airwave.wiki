@@ -9,4 +9,4 @@ Tunefish 4
 
 Not working:
 ------------------------------
-LinPlug Albino 3.22 (both 32-bit and 64-bit)
+LinPlug Albino 3.22 (both 32-bit and 64-bit, only registration screen working, plugin itself doesnt work)
