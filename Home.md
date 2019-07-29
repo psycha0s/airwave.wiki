@@ -4,6 +4,8 @@ Confirmed working:
 ------------------------------
 AudioRealism ABL 2.06
 
+Magnus@Smartelectronx Ambience VST
+
 ReFX quadraSID
 
 Tunefish 4
