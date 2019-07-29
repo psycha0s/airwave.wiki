@@ -16,7 +16,7 @@ Sugar-Bytes Effectrix
 
 Tunefish 4
 
-Voxengo SPAN, MSED, Lateny Delay, ...
+Voxengo SPAN, MSED, Latency Delay, ...
 
 
 Not working:
