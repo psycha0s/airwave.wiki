@@ -2,7 +2,7 @@ Welcome to the airwave wiki!
 
 Confirmed working:
 ------------------------------
-AudioRealism ABL 2.06
+AudioRealism ABL 2.x, ABL 3.x
 
 Bram@Smartelectronx S(m)exoscope
 
