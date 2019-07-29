@@ -2,5 +2,5 @@ Welcome to the airwave wiki!
 
 Confirmed working:
 ------------------------------
-reFx quadraSID
+ReFX quadraSID
 Tunefish 4
