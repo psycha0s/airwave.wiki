@@ -4,6 +4,8 @@ Confirmed working:
 ------------------------------
 AudioRealism ABL 2.06
 
+Bram@Smartelectronix.com S(m)exoscope
+
 Magnus@Smartelectronx Ambience VST
 
 ReFX quadraSID
