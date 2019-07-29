@@ -8,6 +8,8 @@ Bram@Smartelectronx S(m)exoscope
 
 Magnus@Smartelectronx Ambience VST
 
+LuquidSonics ReverbateLE
+
 ReFX quadraSID
 
 Sugar-Bytes Effectrix
