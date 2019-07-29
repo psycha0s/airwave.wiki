@@ -6,6 +6,8 @@ AudioRealism ABL 2.x, ABL 3.x
 
 Bram@Smartelectronx S(m)exoscope
 
+Celemony Melodyne 2.1.0
+
 Magnus@Smartelectronx Ambience VST
 
 LuquidSonics ReverbateLE
