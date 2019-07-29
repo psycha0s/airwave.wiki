@@ -12,6 +12,8 @@ iZotope Ozone 3.15b  (product registration fails, trial/demo mode is working!)
 
 Magnus@Smartelectronx Ambience VST
 
+Nexus 2.7.3  (64-bit not working, 32-bit working)
+
 LuquidSonics ReverbateLE
 
 ReFX quadraSID
@@ -32,3 +34,5 @@ LinPlug Albino 3.22 (both 32-bit and 64-bit, only registration screen working, p
 RNDigital Inspector XL (IXL) 
 
 Synapse Audio DUNE 1.4
+
+Nexus 2.7.3 (troubles with eLicenser / USB dongle)
