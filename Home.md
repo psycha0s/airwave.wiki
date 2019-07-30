@@ -12,8 +12,6 @@ iZotope Ozone 3.15b  (product registration fails, trial/demo mode is working!)
 
 Magnus@Smartelectronx Ambience VST
 
-Nexus 2.7.3  (64-bit not working, 32-bit working)
-
 LuquidSonics ReverbateLE
 
 ReFX quadraSID
