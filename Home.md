@@ -29,10 +29,13 @@ Tunefish 4
 Voxengo SPAN, MSED, Latency Delay, ...
 
 
+Partly working:
+------------------------------
+LinPlug Albino 3.22 (registration screen working, plugin GUI itself doesnt work, audio works)
+
+
 Not working:
 ------------------------------
-LinPlug Albino 3.22 (both 32-bit and 64-bit, only registration screen working, plugin itself doesnt work)
-
 RNDigital Inspector XL (IXL) 
 
-Nexus 2.7.3 (troubles with eLicenser / USB dongle)
+Nexus 2.7.3 (cannot activate license eLicenser / USB dongle issues)
