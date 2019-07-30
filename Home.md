@@ -36,4 +36,4 @@ Not working:
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
-Nexus 2.7.3 (cannot activate license eLicenser / USB dongle issues)
+Nexus 2.7.3 (plugin working but license cannot activate: eLicenser / USB dongle issues)
