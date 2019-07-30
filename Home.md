@@ -8,7 +8,7 @@ Bram@Smartelectronx S(m)exoscope
 
 Celemony Melodyne 2.1.0
 
-iZotope Ozone 3.15b  (product registration fails, trial/demo mode is working!)
+iZotope Ozone 3.15b  (trial/demo mode is working, product registration fails due to empty "challenge" string)
 
 Magnus@Smartelectronx Ambience VST
 
