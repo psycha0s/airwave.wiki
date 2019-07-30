@@ -1,5 +1,14 @@
 Welcome to the airwave wiki!
 
+
+What if my favorite plugin doesn't work? - Try install the following:
+------------------------------
+winetricks vcrun2013
+winetricks vcrun2015
+winetricks wininet
+winetricks gdiplus
+
+
 Confirmed working:
 ------------------------------
 AudioRealism ABL 2.x, ABL 3.x  (activation on ABL 2.x seems not be working)
