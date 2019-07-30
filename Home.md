@@ -12,7 +12,7 @@ iZotope Ozone 3.15b  (trial/demo mode is working, activation fails due to empty 
 
 Magnus@Smartelectronx Ambience VST
 
-LinPlug Albino 3.22 (run "winetricks gdiplus" to make the plugin GUI work, activation GUI always works)
+LinPlug Albino 3.22 (run "winetricks gdiplus" to make plugin GUI work, activation GUI always works)
 
 LuquidSonics ReverbateLE
 
