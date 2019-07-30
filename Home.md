@@ -22,7 +22,7 @@ Sugar-Bytes Effectrix
 
 Sylenth1 (no d2d1.dll override required. md5sum d2d1.dll: e2c03c1220f4b5bbfa631a03fb125ffc)
 
-Synapse Audio DUNE 1.4
+Synapse Audio DUNE 1.4 (some GUI flickering, but works)
 
 Tunefish 4
 
