@@ -12,6 +12,8 @@ iZotope Ozone 3.15b  (product registration fails, trial/demo mode is working!)
 
 Magnus@Smartelectronx Ambience VST
 
+LinPlug Albino 3.22 (run "winetricks gdiplus" to make the GUI work, registration GUI works without gdiplus)
+
 LuquidSonics ReverbateLE
 
 ReFX quadraSID
@@ -25,11 +27,6 @@ Synapse Audio DUNE 1.4
 Tunefish 4
 
 Voxengo SPAN, MSED, Latency Delay, ...
-
-
-Partly working:
-------------------------------
-LinPlug Albino 3.22 (registration screen working, plugin GUI itself doesnt work, audio works)
 
 
 Not working:
