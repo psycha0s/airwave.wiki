@@ -8,11 +8,11 @@ Bram@Smartelectronx S(m)exoscope
 
 Celemony Melodyne 2.1.0
 
-iZotope Ozone 3.15b  (trial/demo mode is working, registration fails due to empty "challenge" string)
+iZotope Ozone 3.15b  (trial/demo mode is working, activation fails due to empty "challenge" string)
 
 Magnus@Smartelectronx Ambience VST
 
-LinPlug Albino 3.22 (run "winetricks gdiplus" to make the GUI work, registration GUI works without gdiplus)
+LinPlug Albino 3.22 (run "winetricks gdiplus" to make the plugin GUI work, activation GUI always works)
 
 LuquidSonics ReverbateLE
 
