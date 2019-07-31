@@ -48,4 +48,6 @@ Not working:
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
+KORG Legacy M1 VSTi (problems with activation)
+
 Nexus 2.7.3 (plugin working but license cannot activate: eLicenser / USB dongle issues)
