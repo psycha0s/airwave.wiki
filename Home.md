@@ -27,6 +27,8 @@ iZotope Ozone 3.15b  (trial/demo mode is working, activation fails due to empty 
 
 Magnus@Smartelectronx Ambience VST
 
+Nexus 2.7.3 (plugin working but there are eLicenser / USB dongle issues. If you have a Nexus 2 version that does't require USB dongle/eLicenser it works)
+
 LinPlug Albino 3.22 (run "winetricks gdiplus" to make plugin GUI work, activation GUI always works)
 
 LuquidSonics ReverbateLE
@@ -50,4 +52,3 @@ RNDigital Inspector XL (IXL)
 
 KORG Legacy M1 VSTi (problems with activation)
 
-Nexus 2.7.3 (plugin working but license cannot activate: eLicenser / USB dongle issues)
