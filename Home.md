@@ -21,7 +21,7 @@ Bram@Smartelectronx S(m)exoscope
 
 Celemony Melodyne 2.1.0
 
-IK Multimedia Sampletank 2.5, 3, 4, 4 SE
+IK Multimedia SampleTank 2.5, 3, 4, 4 SE
 
 iZotope Ozone 3.15b  (trial/demo mode is working, activation fails due to empty "challenge" string)
 
