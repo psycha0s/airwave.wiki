@@ -3,6 +3,8 @@ Welcome to the airwave wiki!
 
 What if my favorite plugin doesn't work? - Try install the following:
 ------------------------------
+winetricks vcrun6sp6
+
 winetricks vcrun2013
 
 winetricks vcrun2015
