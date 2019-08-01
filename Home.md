@@ -4,9 +4,13 @@ Welcome to the airwave wiki!
 What if my favorite plugin doesn't work? - Try install the following:
 ------------------------------
 `winetricks vcrun6sp6`
+
 `winetricks vcrun2013`
+
 `winetricks vcrun2015`
+
 `winetricks wininet`
+
 `winetricks gdiplus`
 
 
@@ -66,11 +70,17 @@ The M1 registration tool is using a custom URI protocol handler. In order to mak
 ~/.local/share/applications/at-collection-m1.desktop
 ----
 `[Desktop Entry]`
+
 `Type=Application`
+
 `Name=KORG at-collection-m1 URL protocol handler`
+
 `Exec=/home/yourusername/at-collection-m1.sh %u`
+
 `#Exec=/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe %u`
+
 `StartupNotify=false`
+
 `MimeType=x-scheme-handler/at-collection-m1;`
 
 and
@@ -78,11 +88,15 @@ and
 ~/at-collection-m1.sh
 ----
 `#!/bin/bash`
+
 `echo  > ~/m1_authlog.txt`
+
 `/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe `
 
 finally run these commands:
 
 `chmod +x ~/at-collection-m1.sh`
+
 `cd ~/.local/share/applications/`
+
 `xdg-mime default at-collection-m1.desktop x-scheme-handler/at-collection-m1`
