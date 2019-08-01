@@ -89,7 +89,7 @@ and
 ----
 `#!/bin/bash`
 
-`echo  > ~/m1_authlog.txt`
+`echo  > ~/at-collection-m1.log`
 
 `/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe `
 
