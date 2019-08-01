@@ -65,7 +65,7 @@ Zampler RX
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
-sforzando Vst (no direct 2d support, tried both d2d1.dlls)
+sforzando Vst (plugin error showing "no direct 2d support", tried two different d2d1.dll but not success)
 
 
 ***
