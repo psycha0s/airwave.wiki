@@ -55,6 +55,8 @@ Voxengo SPAN, MSED, Sound Delay, Latency Delay, ...
 
 VSCO2 Orchestra (VSCO2 Rompler)
 
+Zampler RX
+
 
 ***
 
