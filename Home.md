@@ -75,7 +75,7 @@ The M1 registration tool is using a custom URI protocol handler. In order to mak
 
 `Name=KORG at-collection-m1 URL protocol handler`
 
-`Exec=/home/yourusername/at-collection-m1.sh %u`
+`Exec=/home/**yourusername**/at-collection-m1.sh %u`
 
 `#Exec=/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe %u`
 
