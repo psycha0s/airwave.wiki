@@ -15,7 +15,7 @@ winetricks gdiplus
 
 
 
-Confirmed working:
+**Confirmed working:**
 ------------------------------
 AudioRealism ABL 2.x, ABL 3.x  (activation on ABL 2.x seems not be working)
 
@@ -26,6 +26,8 @@ Celemony Melodyne 2.1.0
 IK Multimedia SampleTank 2.5, 3, 4, 4 SE
 
 iZotope Ozone 3.15b  (trial/demo mode is working, activation fails due to empty "challenge" string)
+
+KORG Legacy M1 VSTi (see below)
 
 Magnus@Smartelectronx Ambience VST
 
@@ -48,9 +50,36 @@ Tunefish 4
 Voxengo SPAN, MSED, Latency Delay, ...
 
 
-Not working:
+**Not working:**
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
-KORG Legacy M1 VSTi (problems with activation tool, might be working when manually putting ~/.wine/drive_c/ProgramData/KORG/Collection/CP/licenses.txt)
 
+
+**KORG Legacy M1 VST**
+------------------------------
+The M1 registration tool is using a custom URI protocol handler. In order to make this work, you need to create the following files:
+
+~/.local/share/applications/at-collection-m1.desktop
+----
+[Desktop Entry]
+Type=Application
+Name=KORG at-collection-m1 URL protocol handler
+Exec=/home/yourusername/at-collection-m1.sh %u
+#Exec=/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe %u
+StartupNotify=false
+MimeType=x-scheme-handler/at-collection-m1;
+
+and
+
+~/at-collection-m1.sh
+----
+#!/bin/bash
+echo $1 > ~/m1_authlog.txt
+/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe $1
+
+finally run these commands:
+
+chmod +x ~/at-collection-m1.sh
+cd ~/.local/share/applications/
+xdg-mime default at-collection-m1.desktop x-scheme-handler/at-collection-m1
