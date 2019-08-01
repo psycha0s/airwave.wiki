@@ -33,7 +33,7 @@ KORG Legacy M1 VSTi (see below)
 
 Magnus@Smartelectronx Ambience VST
 
-Nexus 2.7.3 (plugin working but there are eLicenser / USB dongle issues. If you have a Nexus 2 version that does't require USB dongle/eLicenser it works)
+Nexus 2.7.3 (plugin working but there are eLicenser / USB dongle issues. If you have a Nexus 2 version that does't require USB dongle/eLicenser it works.  If your plugin works, but crashes when switching to another preset, then your 'Nexus Content' folder is newer than your Nexus.dll and you need to obtain an older version of 'Nexus Content')
 
 LinPlug Albino 3.22 (run "winetricks gdiplus" to make plugin GUI work, activation GUI always works)
 
