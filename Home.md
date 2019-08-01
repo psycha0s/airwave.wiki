@@ -94,6 +94,7 @@ and
 `/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe `
 
 
+
 To set up/register the at-collection-m1 URI protocol handler, finally run these commands:
 
 `chmod +x ~/at-collection-m1.sh`
