@@ -14,6 +14,8 @@ winetricks wininet
 winetricks gdiplus
 
 
+***
+
 
 **Confirmed working:**
 ------------------------------
@@ -50,10 +52,15 @@ Tunefish 4
 Voxengo SPAN, MSED, Latency Delay, ...
 
 
+***
+
+
 **Not working:**
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
+
+***
 
 
 **KORG Legacy M1 VST**
@@ -62,24 +69,24 @@ The M1 registration tool is using a custom URI protocol handler. In order to mak
 
 ~/.local/share/applications/at-collection-m1.desktop
 ----
-[Desktop Entry]
-Type=Application
-Name=KORG at-collection-m1 URL protocol handler
-Exec=/home/yourusername/at-collection-m1.sh %u
-#Exec=/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe %u
-StartupNotify=false
-MimeType=x-scheme-handler/at-collection-m1;
+`[Desktop Entry]`
+`Type=Application`
+`Name=KORG at-collection-m1 URL protocol handler`
+`Exec=/home/yourusername/at-collection-m1.sh %u`
+`#Exec=/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe %u`
+`StartupNotify=false`
+`MimeType=x-scheme-handler/at-collection-m1;`
 
 and
 
 ~/at-collection-m1.sh
 ----
-#!/bin/bash
-echo $1 > ~/m1_authlog.txt
-/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe $1
+`#!/bin/bash`
+`echo  > ~/m1_authlog.txt`
+`/usr/bin/wine ~/.wine/drive_c/Program\ Files\ \(x86\)/Common\ Files/KORG/Collection/M1\ Authorizer.exe `
 
 finally run these commands:
 
-chmod +x ~/at-collection-m1.sh
-cd ~/.local/share/applications/
-xdg-mime default at-collection-m1.desktop x-scheme-handler/at-collection-m1
+`chmod +x ~/at-collection-m1.sh`
+`cd ~/.local/share/applications/`
+`xdg-mime default at-collection-m1.desktop x-scheme-handler/at-collection-m1`
