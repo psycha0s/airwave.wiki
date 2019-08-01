@@ -19,6 +19,8 @@ What if my favorite plugin doesn't work? - Try install the following:
 
 **Confirmed working:**
 ------------------------------
+Ample Sound AMGL2 (Ample Guitar)
+
 AudioRealism ABL 2.x, ABL 3.x  (activation on ABL 2.x seems not be working)
 
 Bram@Smartelectronx S(m)exoscope
