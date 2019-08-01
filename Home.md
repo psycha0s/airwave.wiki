@@ -65,6 +65,8 @@ Zampler RX
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
+sforzando Vst (no direct 2d support, tried both d2d1.dlls)
+
 
 ***
 
