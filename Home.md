@@ -52,5 +52,5 @@ Not working:
 ------------------------------
 RNDigital Inspector XL (IXL) 
 
-KORG Legacy M1 VSTi (problems with activation, might be working when manually putting ~/.wine/drive_c/ProgramData/KORG/Collection/CP/licenses.txt)
+KORG Legacy M1 VSTi (problems with activation tool, might be working when manually putting ~/.wine/drive_c/ProgramData/KORG/Collection/CP/licenses.txt)
 
