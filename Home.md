@@ -51,7 +51,7 @@ Synapse Audio DUNE 1.4 (some GUI flickering, but works)
 
 Tunefish 4
 
-Voxengo SPAN, MSED, Latency Delay, ...
+Voxengo SPAN, MSED, Sound Delay, Latency Delay, ...
 
 VSCO2 Orchestra (VSCO2 Rompler)
 
